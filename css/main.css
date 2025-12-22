@@ -1,0 +1,416 @@
+
+#background_video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; 
+  pointer-events: none; 
+  filter: blur(5px);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 5em;
+  padding: 0.75rem 1rem;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  border-radius: 25px;
+  position: relative; /* ensure absolute children are positioned relative to header */
+  z-index: 1000;
+  width: 75%;
+  margin: 1em auto;
+}
+
+* {
+  color: white;
+}
+
+main form h1 {
+  margin-left: 1em;
+}
+
+main form {
+  margin-bottom: 2em;
+}
+
+main form textarea, main form input {
+  border-radius: 5px;
+  background-color: lightgray;
+  padding: 0.5em;
+  margin-left: 3em;
+  color:black;
+}
+
+main form textarea:invalid {
+  border: 2px solid red;
+}
+
+main form input:invalid {
+  border: 2px solid red;
+}
+
+main form input:valid {
+  border: 2px solid lightgreen;
+}
+
+main form textarea:valid {
+  border: 2px solid lightgreen;
+}
+
+main form textarea {
+  width: 75%;
+  height: auto;
+}
+
+.message {
+  display: block;
+  text-align: center;
+}
+
+#submit-button {
+  background-color: blueviolet;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#submit-button:hover {
+  background-color: white;
+  color: blueviolet;
+  border: blueviolet 2px solid;
+}
+
+header h1 {
+  margin: 0 auto;
+}
+
+footer {
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.75);
+  color: #f1f1f1;
+  width: 75%;
+  padding: 20px;
+  border-radius: 25px;
+  text-align: center;
+  margin: 1em auto;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 5%;
+}
+
+footer article {
+  margin: 0 auto;
+}
+
+
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 25px;
+  padding: 20px;
+  width: 75%;
+  margin: 2em auto;
+}
+
+main h2 {
+  grid-column: span 2;
+  color: white;
+  font-size: 2em;
+  text-align: center;
+  margin-top: 2%;
+}
+
+main article h4 {
+  color: white;
+  font-size: 1.2em;
+  text-align: center;
+  margin-top: 10%;
+}
+
+
+
+.card {
+  position: relative;
+  width: 300px;
+  margin: 30px auto;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+  border-radius: 20px;
+  position: relative;
+  z-index: 2;
+  transform-origin: left bottom;
+  transition: transform 0.35s ease;
+}
+
+.card .back {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 100%;
+  height: 100%;
+  background: blueviolet;
+  border-radius: 20px;
+  z-index: 1;
+  transform-origin: left top;
+  transition: transform 0.35s ease;
+}
+
+/* Hover Effekt */
+.card:hover img {
+  transform: rotate(-6deg);
+  cursor: pointer;
+}
+
+.card:hover .back {
+  transform: rotate(4deg);
+  cursor: pointer;
+}
+
+header .logo {
+    display: flex;
+    transition: transform 0.3s ease;
+}
+
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.logo img {
+    width: 70%;
+    height: 100%;
+    width: 10em;
+    height: 5em;
+}
+
+.nav .nav-menu li a:hover{
+    background-color: violet;
+    border-radius: 10px;
+    text-decoration: underline;
+  }
+
+.nav .nav-menu li a {
+    padding: 1.5em;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    font-size: 1.75em;
+    text-align: center;
+
+  }
+
+
+
+.nav-menu {
+  display: flex;
+  gap: 0em;
+  list-style: none;
+  font-weight: bold;
+  font-size: 1em;
+  margin: 0;
+  margin-left: 5%;
+  padding: 0;
+  text-align: left;
+}
+
+.nav-menu a {
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+  transform: translateX(-8px);
+  z-index: 2000;
+}
+
+.nav-toggle .bar {
+  width: 160%;
+  height: 8px;
+  background-color: #fff;
+  display: block;
+  transition: transform 0.3s ease, opacity 0.2s ease;
+  transform-origin: center;
+  margin-right: 110%;
+  z-index: 2002;
+}
+
+/* Hamburger X animation */
+.nav-toggle.open .bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.open .bar:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.nav-toggle.open .bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+  margin-bottom: 1em;
+}
+
+
+
+.nav-menu {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3em;
+    text-align: center;
+    background-color: #111;
+    padding: 0.5em;
+    margin: 0 0.5em 0 50%;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10em);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.nav[data-visible="true"] .nav-menu {
+    opacity: 1;
+    background-color: blueviolet;
+    border-radius: 10px;
+    padding-top: 2.2em;
+    padding-bottom: 2em;
+    padding-left: 2em;
+    visibility: visible;
+    transform: translateY(-3.25em);
+    pointer-events: auto;
+    text-align: left;
+    z-index: 1001;
+}
+
+  
+  
+.nav .nav-menu li a:hover{
+    background-color: violet;
+    border-radius: 10px;
+    text-decoration: underline;
+}
+
+.nav .nav-menu li a {
+    padding-top: 1.3em;
+    padding-bottom: 1.3em;
+    padding: 1.3em;
+    font-size : 1em;
+}
+
+
+
+
+.nav-toggle {
+  display: flex;
+  margin-left: auto;
+  transform: translateX(-8px);
+  z-index: 2000;
+}
+
+header .logo:hover {
+  transform: scale(1.1);
+}
+
+
+@media (max-width: 930px) {
+  main {
+    display: block;
+  }
+}
+
+@media (max-width: 900px) {
+  header h1 {
+    display: none !important;
+  }
+}
+
+@media (max-width: 700px) {
+  footer {
+    display: block;
+    text-align: center;
+  }
+  footer article {
+    margin: 3em auto;
+  }
+}
+
+@media (max-width: 500px) {
+  .card {
+    width: 80%;
+  }
+}
+
+#builds {
+  display: block;
+}
+
+#homescreen {
+  background: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+}
+
+#build_column {
+  grid-column: 1 / -1;
+}
+
+#homescreen h2 {
+  background: rgba(0, 0, 0, 0.75);
+  padding-top: 2em;
+  padding-bottom: 2em;
+  border-radius: 25px;
+  margin: 0 auto;
+}
+
+#homescreen a {
+  text-decoration: none;
+}
+
+#homescreen a:hover {
+  transition: transform 0.3s ease;
+  transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+  #homescreen {
+    grid-template-columns: 1fr;
+    gap: 2em;
+  }
+}
+
+@media (max-width: 650px) {
+  .nav-menu {
+    margin: 0 0.5em 0 20%;
+  }
+}
