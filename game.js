@@ -59,7 +59,7 @@ function loop() {
   ctx.fillStyle = "#3b3b3b"
   ctx.fillRect(50,dinoY,24,24)
 
-  if (Math.random() < 0.02) obstacles.push({x:800})
+  if (Math.random() < 0.01) obstacles.push({x:800})
 
   ctx.fillStyle = "#2a2a2a"
   obstacles.forEach(o => {
