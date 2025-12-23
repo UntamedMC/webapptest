@@ -19,7 +19,7 @@ header {
   background-color: rgba(0, 0, 0, 0.75);
   color: #fff;
   border-radius: 25px;
-  position: relative; /* ensure absolute children are positioned relative to header */
+  position: relative;
   z-index: 1000;
   width: 75%;
   margin: 1em auto;
@@ -39,26 +39,26 @@ main form {
 
 main form textarea, main form input {
   border-radius: 5px;
-  background-color: lightgray;
+  background-color: rgba(132,140,73, 0.2);
   padding: 0.5em;
   margin-left: 3em;
   color:black;
 }
 
 main form textarea:invalid {
-  border: 2px solid red;
+  border: 1px solid red;
 }
 
 main form input:invalid {
-  border: 2px solid red;
+  border: 1px solid red;
 }
 
 main form input:valid {
-  border: 2px solid lightgreen;
+  border: 1px solid lightgreen;
 }
 
 main form textarea:valid {
-  border: 2px solid lightgreen;
+  border: 1px solid lightgreen;
 }
 
 main form textarea {
@@ -78,12 +78,12 @@ main form textarea {
   padding: 10px 20px;
   border-radius: 5px;
   cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
 }
 
 #submit-button:hover {
-  background-color: white;
+  background-color: #80A2BF;
   color: #3D5068;
-  border: #3D5068 2px solid;
 }
 
 header h1 {
@@ -395,10 +395,10 @@ header .logo:hover {
 
 #homescreen a {
   text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
 }
 
 #homescreen a:hover {
-  transition: transform 0.3s ease;
   transform: scale(1.05);
 }
 
@@ -418,8 +418,10 @@ header .logo:hover {
 #builds img{
   display: block;
   margin:  0 auto;
-  width: 90%;
-  height: auto;
+  height: 90em;
+  width: auto;
+
+
 }
 
 #builds p{
@@ -432,4 +434,11 @@ main img{
   width: 300px;
   height: 200px;
   object-fit: cover;
+}
+ 
+footer a{
+  display: block;
+  color: white;
+  text-decoration: none;
+
 }
