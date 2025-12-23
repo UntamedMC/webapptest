@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="css/main.css">
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="css/game.css">
+    <script src="script.js" defer></script>
+    <script src="game.js" defer></script>
 </head>
 <body>
     <video autoplay muted loop id="background_video">
@@ -59,6 +61,20 @@
             <h2>Contact Us</h2>
         </article>
     </a>
+    <button id="secretBtn">
+      ?
+      <span id="clickCounter">0</span>
+    </button>
+
+    <div id="dinoOverlay">
+      <canvas id="dinoGame" width="800" height="200"></canvas>
+      <p>Space oder Klick zum Springen</p>
+    </div>
+    <button id="jumpscareBtn">!</button>
+
+    <div id="jumpscareOverlay">
+      <img src="https://media1.tenor.com/m/x8v1oNUOmg4AAAAd/rickroll-roll.gif" alt="404 error">
+    </div>
   </main>
   <footer>
     <article>
@@ -77,5 +93,6 @@
       <p>Linked In</p>
     </article>
   </footer>
+  
 </body>
 </html>

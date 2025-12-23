@@ -1,0 +1,20 @@
+main {
+    display: block;
+    text-align: center;
+}
+
+main header {
+    display: block;
+    text-align: center;
+    background: none;
+    z-index: 50;
+}
+
+.fact-box {
+    border: 2px solid blueviolet;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 1em auto;
+    width: 75%;
+    background: rgba(230, 230, 250, 0.3);
+}
